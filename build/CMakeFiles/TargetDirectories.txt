@@ -1,0 +1,3 @@
+/home/lokar/Documents/Opengl Basic Window/build/CMakeFiles/Opengl_Project.dir
+/home/lokar/Documents/Opengl Basic Window/build/CMakeFiles/edit_cache.dir
+/home/lokar/Documents/Opengl Basic Window/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/lokar/Documents/Opengl Basic Window/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/Opengl_Project.dir/src/main.cpp.o -c \"/home/lokar/Documents/Opengl Basic Window/src/main.cpp\"",
+  "file": "/home/lokar/Documents/Opengl Basic Window/src/main.cpp",
+  "output": "CMakeFiles/Opengl_Project.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/lokar/Documents/Opengl Basic Window/build",
+  "command": "/usr/bin/gcc   -g -o CMakeFiles/Opengl_Project.dir/src/glad.c.o -c \"/home/lokar/Documents/Opengl Basic Window/src/glad.c\"",
+  "file": "/home/lokar/Documents/Opengl Basic Window/src/glad.c",
+  "output": "CMakeFiles/Opengl_Project.dir/src/glad.c.o"
+}
+]
